@@ -10,7 +10,7 @@
  * 6. Cache Offline: Preserva arquivos estáticos e recursos essenciais.
  */
 
-const CACHE_NAME = 'migou-pwa-v37-migo311-concluir-habilitado';
+const CACHE_NAME = 'migou-pwa-v38-migou-repo-vercel-ready';
 const STATIC_ASSETS = [
   './manifest.json',
   './icon.svg',
