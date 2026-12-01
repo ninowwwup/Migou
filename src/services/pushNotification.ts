@@ -19,7 +19,7 @@ export function isPushSupported(): boolean {
 }
 
 /**
- * Registra o Service Worker (./sw.js) compatível com raiz (Vercel/Cloudflare) ou subcaminho (/Migou/)
+ * Registra o Service Worker (./sw.js) compatível com raiz ou subcaminho GitHub Pages (/Migou/)
  */
 export async function registerAppServiceWorker(): Promise<ServiceWorkerRegistration | null> {
   if (typeof window === 'undefined' || !('serviceWorker' in navigator)) {
